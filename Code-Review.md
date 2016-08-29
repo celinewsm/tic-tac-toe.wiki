@@ -39,7 +39,7 @@
 
 // in html 
 
-<div class="box .bdr-right .bdr-left .bdr-bot" id="r1c1"></div>
+<div class="box bdr-right bdr-left bdr-bot" id="r1c1"></div>
 
 // if you're only using your id for applying css, 
 // you can also remove the id's. 
